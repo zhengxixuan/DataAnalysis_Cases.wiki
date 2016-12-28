@@ -1,1 +1,7 @@
-Welcome to the Learn-Python wiki!
+# 郑嘻嘻的 Python 学习之路
+
+对未知更多的是期待，而非恐惧，也许这是年轻的一种表现。不管有多少坑，请保持前进的步伐，每天进步一点点。
+
+## 预习阶段
+
+完成《Learn Python the Hard Way》前 23 个小练习
