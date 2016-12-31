@@ -2,6 +2,6 @@
 
 ## list of symbols
 
-- `print`:
+- `print`
 
 ## list of mistakes
