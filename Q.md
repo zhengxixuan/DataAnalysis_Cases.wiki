@@ -1,0 +1,2 @@
+- 「6W」完成 Strings 和 Numbers 习题，遗留下来一个问题[待解决](https://github.com/zhengxixuan/ipython/blob/master/02LP3withJupyter/exercises/Strings_exercises.ipynb)：字符串与变量之间连接，如何表示空格？
+- 「7W」习题做不来，卡在如何合并两个字典?
